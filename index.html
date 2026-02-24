@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>李周阳 - 音乐作品展示</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .category {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .category-title {
+            font-size: 1.5em;
+            color: #333;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 3px solid #667eea;
+            font-weight: 600;
+        }
+
+        .audio-item {
+            margin-bottom: 12px;
+            padding: 12px 12px 12px 18px;
+            background: #f8f9fa;
+            border-radius: 12px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .audio-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .audio-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .audio-dot {
+            width: 8px;
+            height: 8px;
+            background: #667eea;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        audio {
+            flex: 1;
+            height: 40px;
+            outline: none;
+        }
+
+        audio::-webkit-media-controls-panel {
+            background-color: #fff;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            .category {
+                padding: 20px;
+            }
+
+            .category-title {
+                font-size: 1.3em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>李周阳 音乐作品</h1>
+            <p>编曲制作 | 音频处理 | 音乐创作</p>
+        </header>
+
+        <!-- Symphony -->
+        <div class="category">
+            <div class="category-title">交响乐</div>
+            <div class="audio-item">
+                <div class="audio-dot"></div>
+                <audio controls>
+                    <source src="symphony/hollywood-style.mp3" type="audio/mpeg">
+                    您的浏览器不支持音频播放
+                </audio>
+            </div>
+        </div>
+
+        <!-- Orchestra Accompaniment -->
+        <div class="category">
+            <div class="category-title">交响乐团伴奏</div>
+            <div class="audio-item">
+                <div class="audio-dot"></div>
+                <audio controls>
+                    <source src="orchestra-accompaniment/chuanqi.mp3" type="audio/mpeg">
+                    您的浏览器不支持音频播放
+                </audio>
+            </div>
+        </div>
+
+        <!-- Chamber Music -->
+        <div class="category">
+            <div class="category-title">室内乐</div>
+            <div class="audio-item">
+                <div class="audio-dot"></div>
+                <audio controls>
+                    <source src="chamber-music/improvisation-quintet.mp3" type="audio/mpeg">
+                    您的浏览器不支持音频播放
+                </audio>
+            </div>
+        </div>
+
+        <!-- Pop Music -->
+        <div class="category">
+            <div class="category-title">流行音乐</div>
+            <div class="audio-item">
+                <div class="audio-dot"></div>
+                <audio controls>
+                    <source src="pop-music/zhengzhou-choir.mp3" type="audio/mpeg">
+                    您的浏览器不支持音频播放
+                </audio>
+            </div>
+        </div>
+
+        <!-- Xiaojinzhong Choir -->
+        <div class="category">
+            <div class="category-title">小金钟合唱展演</div>
+            <div class="audio-item">
+                <div class="audio-dot"></div>
+                <audio controls>
+                    <source src="xiaojinzhong-choir/performance.mp3" type="audio/mpeg">
+                    您的浏览器不支持音频播放
+                </audio>
+            </div>
+        </div>
+
+        <!-- Wenshan Promotion -->
+        <div class="category">
+            <div class="category-title">文山市委宣传部（宣传曲约稿）</div>
+            <div class="audio-item">
+                <div class="audio-dot"></div>
+                <audio controls>
+                    <source src="wenshan-promotion/sanqi-full-female.mp3" type="audio/mpeg">
+                    您的浏览器不支持音频播放
+                </audio>
+            </div>
+            <div class="audio-item">
+                <div class="audio-dot"></div>
+                <audio controls>
+                    <source src="wenshan-promotion/sanqi-electronic.mp3" type="audio/mpeg">
+                    您的浏览器不支持音频播放
+                </audio>
+            </div>
+            <div class="audio-item">
+                <div class="audio-dot"></div>
+                <audio controls>
+                    <source src="wenshan-promotion/yiqilai.mp3" type="audio/mpeg">
+                    您的浏览器不支持音频播放
+                </audio>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
